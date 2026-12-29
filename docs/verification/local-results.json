@@ -1,0 +1,229 @@
+{
+  "base_url": "http://127.0.0.1:8181",
+  "results": [
+    {
+      "case": "Health endpoint and database connection",
+      "pass": true
+    },
+    {
+      "case": "Guest is redirected to login",
+      "pass": true
+    },
+    {
+      "case": "Required demo account teacher1",
+      "pass": true
+    },
+    {
+      "case": "Required demo account teacher2",
+      "pass": true
+    },
+    {
+      "case": "Required demo account student1",
+      "pass": true
+    },
+    {
+      "case": "Required demo account student2",
+      "pass": true
+    },
+    {
+      "case": "Student sees both teachers and both students",
+      "pass": true
+    },
+    {
+      "case": "Teacher sees all demo members",
+      "pass": true
+    },
+    {
+      "case": "Student sees another member and the message form",
+      "pass": true
+    },
+    {
+      "case": "Teacher sees another member and the message form",
+      "pass": true
+    },
+    {
+      "case": "Teacher creates student with all five required fields",
+      "pass": true
+    },
+    {
+      "case": "Created student can log in",
+      "pass": true
+    },
+    {
+      "case": "Teacher updates username, password, full name, email and phone",
+      "pass": true
+    },
+    {
+      "case": "Teacher password reset invalidates an older student session",
+      "pass": true
+    },
+    {
+      "case": "Updated student password works",
+      "pass": true
+    },
+    {
+      "case": "Updated contact information is visible",
+      "pass": true
+    },
+    {
+      "case": "Student edits own email and phone while username and name remain fixed",
+      "pass": true
+    },
+    {
+      "case": "Second session before self password change",
+      "pass": true
+    },
+    {
+      "case": "Student changes own password",
+      "pass": true
+    },
+    {
+      "case": "Self password change invalidates another session",
+      "pass": true
+    },
+    {
+      "case": "New self password works",
+      "pass": true
+    },
+    {
+      "case": "Invalid message stays on the intended recipient profile",
+      "pass": true
+    },
+    {
+      "case": "Student leaves a message on teacher profile",
+      "pass": true
+    },
+    {
+      "case": "Other members can view profile messages",
+      "pass": true
+    },
+    {
+      "case": "Another sender cannot edit the message",
+      "pass": true
+    },
+    {
+      "case": "Another sender cannot delete the message",
+      "pass": true
+    },
+    {
+      "case": "Sender edits own message",
+      "pass": true
+    },
+    {
+      "case": "Sender deletes own message",
+      "pass": true
+    },
+    {
+      "case": "Teacher also sends and edits own message",
+      "pass": true
+    },
+    {
+      "case": "Teacher deletes own message",
+      "pass": true
+    },
+    {
+      "case": "Teacher uploads an assignment",
+      "pass": true
+    },
+    {
+      "case": "Student lists uploaded assignments",
+      "pass": true
+    },
+    {
+      "case": "Student downloads the exact assignment bytes",
+      "pass": true
+    },
+    {
+      "case": "Student submits against the selected assignment",
+      "pass": true
+    },
+    {
+      "case": "Another student cannot see the submission list or filename",
+      "pass": true
+    },
+    {
+      "case": "Another student cannot download that submission",
+      "pass": true
+    },
+    {
+      "case": "Teacher1 sees the submission list",
+      "pass": true
+    },
+    {
+      "case": "Teacher1 downloads exact submitted bytes",
+      "pass": true
+    },
+    {
+      "case": "Teacher2 sees the submission list",
+      "pass": true
+    },
+    {
+      "case": "Teacher2 downloads exact submitted bytes",
+      "pass": true
+    },
+    {
+      "case": "Resubmission replaces the previous filename",
+      "pass": true
+    },
+    {
+      "case": "Resubmission keeps the record and updates downloadable bytes",
+      "pass": true
+    },
+    {
+      "case": "Teacher creates challenge from a TXT file and hint",
+      "pass": true
+    },
+    {
+      "case": "Student initially sees hint without answer or content",
+      "pass": true
+    },
+    {
+      "case": "Incorrect guess does not reveal content",
+      "pass": true
+    },
+    {
+      "case": "Correct filename stem returns the exact TXT content",
+      "pass": true
+    },
+    {
+      "case": "Refresh requires another correct guess to show content",
+      "pass": true
+    },
+    {
+      "case": "Answer matching accepts filename extension and letter case",
+      "pass": true
+    },
+    {
+      "case": "Teacher-only page blocks student: student-form",
+      "pass": true
+    },
+    {
+      "case": "Teacher-only page blocks student: assignment-new",
+      "pass": true
+    },
+    {
+      "case": "Teacher-only page blocks student: challenge-new",
+      "pass": true
+    },
+    {
+      "case": "Student cannot invoke teacher management actions",
+      "pass": true
+    },
+    {
+      "case": "State-changing requests require the form token",
+      "pass": true
+    },
+    {
+      "case": "Teacher deletes the test student",
+      "pass": true
+    },
+    {
+      "case": "Deleted student session no longer accesses the application",
+      "pass": true
+    },
+    {
+      "case": "Logout removes access",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "base": "https://challenge1-ncd-production-4187bc26.up.railway.app/",
+  "scope": "Login, read-only feature checks, downloads, logout. No business records changed.",
+  "results": [
+    {
+      "case": "login_teacher1",
+      "pass": true,
+      "status": 200,
+      "page": "page=dashboard"
+    },
+    {
+      "case": "teacher1_users",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_settings",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_assignments",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_challenges",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_profile_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_profile_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_profile_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_profile_4",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_assignment_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_assignment_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_assignment_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_download_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_download_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_download_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher1_logout",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "login_teacher2",
+      "pass": true,
+      "status": 200,
+      "page": "page=dashboard"
+    },
+    {
+      "case": "teacher2_users",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_settings",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_assignments",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_challenges",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_profile_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_profile_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_profile_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_profile_4",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_assignment_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_assignment_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_assignment_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_download_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_download_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_download_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "teacher2_logout",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "login_student1",
+      "pass": true,
+      "status": 200,
+      "page": "page=dashboard"
+    },
+    {
+      "case": "student1_users",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_settings",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_assignments",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_challenges",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_profile_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_profile_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_profile_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_profile_4",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_assignment_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_assignment_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_assignment_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_download_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_download_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_download_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student1_logout",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "login_student2",
+      "pass": true,
+      "status": 200,
+      "page": "page=dashboard"
+    },
+    {
+      "case": "student2_users",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_settings",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_assignments",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_challenges",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_profile_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_profile_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_profile_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_profile_4",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_assignment_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_assignment_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_assignment_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_download_1",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_download_2",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_download_3",
+      "pass": true,
+      "status": 200
+    },
+    {
+      "case": "student2_logout",
+      "pass": true,
+      "status": 200
+    }
+  ]
+}

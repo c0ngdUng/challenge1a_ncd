@@ -1,0 +1,8 @@
+BÀI TẬP 02 — XỬ LÝ BIỂU MẪU VỚI PHP
+
+Tạo biểu mẫu đăng ký thành viên bằng PHP thuần.
+Các trường: tên đăng nhập, họ tên, email, số điện thoại và mật khẩu.
+Kiểm tra dữ liệu ở phía máy chủ và hiển thị thông báo dễ hiểu.
+Sử dụng password_hash để bảo vệ mật khẩu.
+
+Nộp file ZIP chứa mã nguồn và README hướng dẫn chạy.

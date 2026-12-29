@@ -1,0 +1,36 @@
+name: Verify PHP and MySQL
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  functional:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DB_PASSWORD: ci-local-database-only
+      TEST_BASE_URL: http://127.0.0.1:8181
+      TEST_RESULTS_PATH: test-results.json
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and start PHP 8.4 with MySQL 8.4
+        run: docker compose up -d --build
+      - name: Wait for the application
+        run: curl --retry 30 --retry-all-errors --retry-delay 2 --max-time 5 --fail http://127.0.0.1:8181/health
+      - name: Check every PHP file
+        run: docker compose exec -T web sh -c 'find app views public scripts tests -name "*.php" -exec php -l {} \;'
+      - name: Exercise the required workflows
+        run: python3 tests/integration.py
+      - name: Check database and stored files
+        run: docker compose exec -T web php tests/database.php
+      - name: Show application logs on failure
+        if: failure()
+        run: docker compose logs --no-color
+      - name: Stop the disposable stack
+        if: always()
+        run: docker compose down -v

@@ -1,0 +1,11 @@
+BÀI TẬP 01 — THIẾT KẾ TRANG GIỚI THIỆU BẢN THÂN
+
+Mục tiêu: Làm quen với HTML và CSS bằng một trang web giới thiệu bản thân.
+
+Yêu cầu:
+1. Có họ tên, thông tin liên hệ và đoạn giới thiệu ngắn.
+2. Có phần sở thích, kỹ năng và mục tiêu học tập.
+3. Sử dụng HTML có ngữ nghĩa, CSS riêng, hiển thị tốt trên điện thoại.
+4. Không dùng framework có sẵn.
+
+Nộp file ZIP bao gồm mã nguồn và ảnh chụp trang web.

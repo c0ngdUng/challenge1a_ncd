@@ -1,0 +1,21 @@
+PASS Challenge schema has no answer or original filename column
+PASS Challenge progress stores counts and times without submitted answers
+PASS Challenge uses an opaque directory key: 1
+PASS Challenge keeps exactly one original TXT: 1
+PASS Challenge filename is absent from stored metadata: 1
+PASS Challenge uses an opaque directory key: 2
+PASS Challenge keeps exactly one original TXT: 2
+PASS Challenge filename is absent from stored metadata: 2
+PASS Challenge uses an opaque directory key: 3
+PASS Challenge keeps exactly one original TXT: 3
+PASS Challenge filename is absent from stored metadata: 3
+PASS Required demo password is hashed and correct: teacher1
+PASS Required demo password is hashed and correct: teacher2
+PASS Required demo password is hashed and correct: student1
+PASS Required demo password is hashed and correct: student2
+PASS Assignment metadata matches physical file: assignments/demo-html.txt
+PASS Assignment metadata matches physical file: assignments/demo-php.txt
+PASS Assignment metadata matches physical file: assignments/demo-mysql.txt
+PASS Assignment metadata matches physical file: assignments/a6d09b235ba61ad221d269d0bf40e9b8.txt
+PASS Only one current submission exists per assignment and student
+Database checks passed.

@@ -1,0 +1,7 @@
+BÀI TẬP 03 — LÀM QUEN VỚI MYSQL
+
+Thiết kế bảng sinh viên gồm mã số, tên đăng nhập, họ tên, email và số điện thoại.
+Viết câu lệnh thêm, sửa, xóa và tìm kiếm sinh viên.
+Kết nối PHP với MySQL bằng PDO và prepared statements.
+
+Nộp file .sql và mã nguồn PHP trong một file ZIP.
