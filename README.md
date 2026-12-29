@@ -149,3 +149,5 @@ và kiểm tra chức năng cùng các bất biến dữ liệu trên stack dùn
 
 Bảng đối chiếu toàn bộ đề, các giới hạn xác minh và kết quả bàn giao:
 [docs/REQUIREMENTS_REVIEW.md](docs/REQUIREMENTS_REVIEW.md).
+
+Kết quả đã chạy: [GitHub Actions PASS — PHP 8.4 + MySQL 8.4](https://github.com/c0ngdUng/challenge1_ncd/actions/runs/52448644718).

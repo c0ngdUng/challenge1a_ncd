@@ -1,0 +1,107 @@
+Run: https://github.com/c0ngdUng/challenge1_ncd/actions/runs/52448644718
+Source commit: 3b90cda844922c1176a9a2374204a9c4ea4401bb
+Conclusion: success
+Stack: Dockerfile PHP 8.4 + Compose MySQL 8.4
+
+2026-12-29T04:26:15.7731944Z  Image mysql:8.4 Pulling 
+2026-12-29T04:26:22.8325981Z  Image mysql:8.4 Pulled 
+2026-12-29T04:26:51.3214658Z No syntax errors detected in app/pages.php
+2026-12-29T04:26:51.3356816Z No syntax errors detected in app/actions.php
+2026-12-29T04:26:51.3496826Z No syntax errors detected in app/bootstrap.php
+2026-12-29T04:26:51.3632660Z No syntax errors detected in views/profile.php
+2026-12-29T04:26:51.3765706Z No syntax errors detected in views/assignment-form.php
+2026-12-29T04:26:51.3900488Z No syntax errors detected in views/student-form.php
+2026-12-29T04:26:51.4048667Z No syntax errors detected in views/error.php
+2026-12-29T04:26:51.4181858Z No syntax errors detected in views/layout.php
+2026-12-29T04:26:51.4317994Z No syntax errors detected in views/challenge-form.php
+2026-12-29T04:26:51.4455408Z No syntax errors detected in views/settings.php
+2026-12-29T04:26:51.4590402Z No syntax errors detected in views/challenges.php
+2026-12-29T04:26:51.4725785Z No syntax errors detected in views/challenge.php
+2026-12-29T04:26:51.4861676Z No syntax errors detected in views/login.php
+2026-12-29T04:26:51.4996289Z No syntax errors detected in views/assignments.php
+2026-12-29T04:26:51.5131198Z No syntax errors detected in views/dashboard.php
+2026-12-29T04:26:51.5266752Z No syntax errors detected in views/assignment.php
+2026-12-29T04:26:51.5402041Z No syntax errors detected in views/users.php
+2026-12-29T04:26:51.5539416Z No syntax errors detected in public/index.php
+2026-12-29T04:26:51.5674761Z No syntax errors detected in scripts/seed_files.php
+2026-12-29T04:26:51.5809717Z No syntax errors detected in scripts/migrate.php
+2026-12-29T04:26:51.5943191Z No syntax errors detected in scripts/setup.php
+2026-12-29T04:26:51.6076980Z No syntax errors detected in tests/database.php
+2026-12-29T04:26:51.6929740Z PASS Health endpoint and database connection
+2026-12-29T04:26:51.6958942Z PASS Guest is redirected to login
+2026-12-29T04:26:51.9426894Z PASS Required demo account teacher1
+2026-12-29T04:26:52.1858609Z PASS Required demo account teacher2
+2026-12-29T04:26:52.4282153Z PASS Required demo account student1
+2026-12-29T04:26:52.6707572Z PASS Required demo account student2
+2026-12-29T04:26:52.6738225Z PASS Student sees both teachers and both students
+2026-12-29T04:26:52.6764018Z PASS Teacher sees all demo members
+2026-12-29T04:26:52.6788694Z PASS Student sees another member and the message form
+2026-12-29T04:26:52.6811455Z PASS Teacher sees another member and the message form
+2026-12-29T04:26:52.9176570Z PASS Teacher creates student with all five required fields
+2026-12-29T04:26:53.1608165Z PASS Created student can log in
+2026-12-29T04:26:53.3978249Z PASS Teacher updates username, password, full name, email and phone
+2026-12-29T04:26:53.4007940Z PASS Teacher password reset invalidates an older student session
+2026-12-29T04:26:53.6398998Z PASS Updated student password works
+2026-12-29T04:26:53.6422153Z PASS Updated contact information is visible
+2026-12-29T04:26:53.6493615Z PASS Student edits own email and phone while username and name remain fixed
+2026-12-29T04:26:53.8911357Z PASS Second session before self password change
+2026-12-29T04:26:54.3546180Z PASS Student changes own password
+2026-12-29T04:26:54.3579586Z PASS Self password change invalidates another session
+2026-12-29T04:26:54.5950237Z PASS New self password works
+2026-12-29T04:26:54.6010721Z PASS Invalid message stays on the intended recipient profile
+2026-12-29T04:26:54.6080765Z PASS Student leaves a message on teacher profile
+2026-12-29T04:26:54.6106585Z PASS Other members can view profile messages
+2026-12-29T04:26:54.6153735Z PASS Another sender cannot edit the message
+2026-12-29T04:26:54.6187041Z PASS Another sender cannot delete the message
+2026-12-29T04:26:54.6259116Z PASS Sender edits own message
+2026-12-29T04:26:54.6333534Z PASS Sender deletes own message
+2026-12-29T04:26:54.6484365Z PASS Teacher also sends and edits own message
+2026-12-29T04:26:54.6555381Z PASS Teacher deletes own message
+2026-12-29T04:26:54.6658998Z PASS Teacher uploads an assignment
+2026-12-29T04:26:54.6683466Z PASS Student lists uploaded assignments
+2026-12-29T04:26:54.6705715Z PASS Student downloads the exact assignment bytes
+2026-12-29T04:26:54.6821320Z PASS Student submits against the selected assignment
+2026-12-29T04:26:54.6846883Z PASS Another student cannot see the submission list or filename
+2026-12-29T04:26:54.6866339Z PASS Another student cannot download that submission
+2026-12-29T04:26:54.6890422Z PASS Teacher1 sees the submission list
+2026-12-29T04:26:54.6912704Z PASS Teacher1 downloads exact submitted bytes
+2026-12-29T04:26:54.6936260Z PASS Teacher2 sees the submission list
+2026-12-29T04:26:54.6956896Z PASS Teacher2 downloads exact submitted bytes
+2026-12-29T04:26:54.7049316Z PASS Resubmission replaces the previous filename
+2026-12-29T04:26:54.7069949Z PASS Resubmission keeps the record and updates downloadable bytes
+2026-12-29T04:26:54.7175980Z PASS Teacher creates challenge from a TXT file and hint
+2026-12-29T04:26:54.7202099Z PASS Student initially sees hint without answer or content
+2026-12-29T04:26:54.7279185Z PASS Incorrect guess does not reveal content
+2026-12-29T04:26:54.7375227Z PASS Correct filename stem returns the exact TXT content
+2026-12-29T04:26:54.7399544Z PASS Refresh requires another correct guess to show content
+2026-12-29T04:26:54.7471337Z PASS Answer matching accepts filename extension and letter case
+2026-12-29T04:26:54.7489394Z PASS Teacher-only page blocks student: student-form
+2026-12-29T04:26:54.7508561Z PASS Teacher-only page blocks student: assignment-new
+2026-12-29T04:26:54.7530320Z PASS Teacher-only page blocks student: challenge-new
+2026-12-29T04:26:54.7559689Z PASS Student cannot invoke teacher management actions
+2026-12-29T04:26:54.7577810Z PASS State-changing requests require the form token
+2026-12-29T04:26:54.7676905Z PASS Teacher deletes the test student
+2026-12-29T04:26:54.7710942Z PASS Deleted student session no longer accesses the application
+2026-12-29T04:26:54.7781750Z PASS Logout removes access
+2026-12-29T04:26:54.7785018Z 56 / 56 checks passed
+2026-12-29T04:26:54.9201306Z PASS Challenge schema has no answer or original filename column
+2026-12-29T04:26:54.9208162Z PASS Challenge progress stores counts and times without submitted answers
+2026-12-29T04:26:54.9211520Z PASS Challenge uses an opaque directory key: 1
+2026-12-29T04:26:54.9212679Z PASS Challenge keeps exactly one original TXT: 1
+2026-12-29T04:26:54.9213575Z PASS Challenge filename is absent from stored metadata: 1
+2026-12-29T04:26:54.9214332Z PASS Challenge uses an opaque directory key: 2
+2026-12-29T04:26:54.9214873Z PASS Challenge keeps exactly one original TXT: 2
+2026-12-29T04:26:54.9215542Z PASS Challenge filename is absent from stored metadata: 2
+2026-12-29T04:26:54.9216170Z PASS Challenge uses an opaque directory key: 3
+2026-12-29T04:26:54.9216749Z PASS Challenge keeps exactly one original TXT: 3
+2026-12-29T04:26:54.9217276Z PASS Challenge filename is absent from stored metadata: 3
+2026-12-29T04:26:55.1504024Z PASS Required demo password is hashed and correct: teacher1
+2026-12-29T04:26:55.3792485Z PASS Required demo password is hashed and correct: teacher2
+2026-12-29T04:26:55.6078748Z PASS Required demo password is hashed and correct: student1
+2026-12-29T04:26:55.8365276Z PASS Required demo password is hashed and correct: student2
+2026-12-29T04:26:55.8368734Z PASS Assignment metadata matches physical file: assignments/demo-html.txt
+2026-12-29T04:26:55.8369643Z PASS Assignment metadata matches physical file: assignments/demo-php.txt
+2026-12-29T04:26:55.8370618Z PASS Assignment metadata matches physical file: assignments/demo-mysql.txt
+2026-12-29T04:26:55.8371610Z PASS Assignment metadata matches physical file: assignments/177a2f304742740a542590a355aa8365.txt
+2026-12-29T04:26:55.8372378Z PASS Only one current submission exists per assignment and student
+2026-12-29T04:26:55.8372784Z Database checks passed.

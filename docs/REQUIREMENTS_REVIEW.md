@@ -38,7 +38,7 @@ https://challenge1-ncd-production-4187bc26.up.railway.app/?page=login
 | Mọi thành viên đã đăng nhập xem danh sách và chi tiết người khác; gửi/sửa/xóa tin nhắn | 2 | `users`/`profile` trong `app/pages.php`; `message_send`, `message_edit`, `message_delete` trong `actions.php`. Người sửa/xóa phải trùng `sender_id`. Hai vai trò đều được kiểm thử. | Đáp ứng |
 | Giáo viên upload đề; sinh viên liệt kê và tải đề | 1 | `assignment_create`, `assignments`, `assignment`, `download&type=assignment`; upload qua `store_upload_record()`. Đã so sánh byte tải về với byte đã upload trên bản local. | Đáp ứng |
 | Sinh viên upload bài làm cho bài tập tương ứng; chỉ giáo viên thấy danh sách bài làm | 1 | `submission_create` dùng `assignment_id` và ID sinh viên trong session. Nhánh sinh viên không truy vấn danh sách của lớp; chỉ lấy `$mine`. Download kiểm tra giáo viên/chủ sở hữu. UNIQUE `(assignment_id, student_id)` cho phép nộp lại thay file trước. | Đáp ứng; sinh viên vẫn xem/tải được bài của chính mình, không có danh sách của bạn khác |
-| Giáo viên tạo challenge từ TXT thơ/văn; tên không dấu, một khoảng trắng giữa từ; nhập gợi ý; đáp án là tên file, không lưu đáp án riêng | 1 | `challenge_create`, `upload_file(..., true)`, bảng `challenges`. Giữ file gốc trong `storage/challenges/<32 ký tự hex>/<tên gốc>.txt`; DB chỉ giữ khóa thư mục ngẫu nhiên. Không có cột answer/filename/answer_hash; không lưu lượt đoán. | Đáp ứng theo cách hiểu tên file gốc chính là nơi chứa đáp án, không tạo bản lưu đáp án riêng |
+| Giáo viên tạo challenge từ TXT thơ/văn; tên không dấu, một khoảng trắng giữa từ; nhập gợi ý; đáp án là tên file, không lưu đáp án riêng | 1 | `challenge_create`, `upload_file(..., true)`, bảng `challenges`. Giữ file gốc trong `storage/challenges/<32 ký tự hex>/<tên gốc>.txt`; DB chỉ giữ khóa thư mục ngẫu nhiên. Không có cột answer/filename/answer_hash; không lưu nội dung đáp án sinh viên đã nhập. | Đáp ứng theo cách hiểu tên file gốc chính là nơi chứa đáp án, không tạo bản lưu đáp án riêng |
 | Sinh viên xem gợi ý, nhập đúng để nhận nội dung file | 1 | `challenge_guess` gọi `challenge_answer_path()`, đọc chính file khớp tên. Đoán sai không lộ nội dung; đoán đúng trả thơ/văn qua session một lần rồi xóa nội dung tạm. | Đáp ứng |
 | Mã nguồn và database trên GitHub, code sạch | Đầu ra | Toàn bộ source, schema/seed, bản SQL gộp, fixture, README, test và báo cáo nằm trong repository. Các view đã tách dòng/thụt lề để dễ đọc; mã PHP trong view được giữ nguyên. | Bản bàn giao đã chuẩn bị đầy đủ |
 | URL public + teacher1/teacher2/student1/student2 và mật khẩu quy định | Đầu ra | README có URL và đủ bốn tài khoản, mật khẩu `123456a@A`. Cả bốn đăng nhập thành công trên web public. Database lưu bcrypt, không lưu mật khẩu đăng nhập dạng rõ. | Đáp ứng |
@@ -119,6 +119,7 @@ hoặc log có cookie vào repository. Dữ liệu công khai bàn giao là bộ
 | Kiểm thử chức năng local sau chỉnh sửa | **56/56 PASS** | `verification/local-results.json`, `tests/integration.py` |
 | Kiểm tra database/file local | **20/20 PASS** | `verification/database-results.txt`, `tests/database.php` |
 | Web public: bốn tài khoản, các trang, hồ sơ, đề bài và đăng xuất | **64/64 PASS** | `verification/live-results.json` |
+| GitHub Actions: Docker PHP 8.4 + MySQL 8.4 | **PASS: 56 kiểm tra chức năng + 20 kiểm tra database/file** | [Run thành công](https://github.com/c0ngdUng/challenge1_ncd/actions/runs/52448644718), `verification/github-actions.txt` |
 | `/health` trên web public | HTTP 200, `{"status":"ok"}` | Kiểm tra HTTP trực tiếp |
 | Cookie web public | Secure, HttpOnly, SameSite=Lax | Response đăng nhập/trang public |
 | Bản SQL bàn giao | Có schema/seed + fixtures; khởi tạo local thành công | `scripts/setup.php`, `database/` |
@@ -138,8 +139,12 @@ tự UTF-8 đã giải mã, không phải kích thước byte ghi trong database
 
 - Môi trường kiểm thử local của lần rà soát dùng **PHP 8.4.29 và MariaDB 11.8.9**, qua
   driver `pdo_mysql`. Không trình bày kết quả đó thành bằng chứng đã chạy MySQL 8.4.
-  Workflow GitHub được cấu hình để chạy Dockerfile PHP 8.4 và MySQL 8.4 thực tế; trạng
-  thái run trên GitHub là bằng chứng bổ sung, độc lập với log local lưu ở đây.
+  Sau đó workflow GitHub đã build và chạy thành công **Docker PHP 8.4 + MySQL 8.4**,
+  gồm 56/56 kiểm tra chức năng và 20/20 kiểm tra database/file.
+  [Run 52448644718](https://github.com/c0ngdUng/challenge1_ncd/actions/runs/52448644718)
+  kiểm tra source commit `3b90cda844922c1176a9a2374204a9c4ea4401bb`;
+  `verification/github-actions.txt` lưu trích xuất kết quả. Các commit sau chỉ bổ sung
+  tài liệu không được trình bày thành source đã chạy ở run này.
 - Không có quyền truy cập database Railway/biến môi trường/volume trong lần rà soát;
   chưa xác minh trực tiếp phiên bản DB production, quyền DB hay dữ liệu tồn tại sau restart.
 - Kiểm thử ghi dữ liệu chạy trên stack local riêng. Với web public, đã xác minh các
